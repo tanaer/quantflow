@@ -10,7 +10,7 @@ services:
       context: ./backend
       dockerfile: Dockerfile
     ports:
-      - "8000:8000"
+      - "6000:8000"
     environment:
       - PYTHONUNBUFFERED=1
       - DEBUG=false
